@@ -1,0 +1,35 @@
+{
+  "linear_regression": {
+    "test_mse": 3.978086
+  },
+  "classification": {
+    "own_logistic": {
+      "roc_auc": 0.837184,
+      "accuracy": 0.74,
+      "precision": 0.742574,
+      "recall": 0.742574,
+      "f1": 0.742574
+    },
+    "logistic_regression": {
+      "roc_auc": 0.837184,
+      "accuracy": 0.74,
+      "precision": 0.742574,
+      "recall": 0.742574,
+      "f1": 0.742574
+    },
+    "decision_tree": {
+      "roc_auc": 0.634813,
+      "accuracy": 0.635,
+      "precision": 0.634615,
+      "recall": 0.653465,
+      "f1": 0.643902
+    },
+    "knn": {
+      "roc_auc": 0.687719,
+      "accuracy": 0.62,
+      "precision": 0.634409,
+      "recall": 0.584158,
+      "f1": 0.608247
+    }
+  }
+}
